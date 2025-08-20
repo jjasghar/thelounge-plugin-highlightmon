@@ -1,0 +1,30 @@
+{
+  "name": "thelounge-plugin-highlightmon",
+  "version": "1.0.0",
+  "description": "A plugin for TheLounge that creates a highlight monitor to stream all highlighted messages in real-time",
+  "main": "index.js",
+  "keywords": [
+    "thelounge",
+    "plugin",
+    "highlight",
+    "monitor",
+    "irc"
+  ],
+  "author": "jjasghar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "thelounge": {
+    "name": "highlightmon",
+    "type": "plugin"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jjasghar/thelounge-plugin-highlightmon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jjasghar/thelounge-plugin-highlightmon/issues"
+  },
+  "homepage": "https://github.com/jjasghar/thelounge-plugin-highlightmon#readme"
+}
